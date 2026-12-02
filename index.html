@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123f3b">
+<meta name="description" content="A personal note of hope from your neighbour, Malusi Nkosi. Open the envelope to read your letter.">
+<meta property="og:title" content="A little hope, from your neighbour"><meta property="og:description" content="There’s a letter waiting for you. A personal note from Malusi Nkosi."><meta property="og:type" content="website">
+<title>A little hope · From Malusi</title>
+<style>
+:root{color-scheme:light;--ink:#173f39;--gold:#d9b77b;--paper:#fffdf7;--sans:'Segoe UI',Arial,sans-serif;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0;background:#123f3b;color:#f5f3e8;font-family:var(--sans);min-height:100svh;background-image:radial-gradient(ellipse at 50% 35%,#285a50 0,transparent 65%),linear-gradient(145deg,#173f3b,#0b2d2c);overflow-x:hidden}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit}button:focus-visible,a:focus-visible{outline:3px solid #e8be72;outline-offset:7px}main{position:relative;z-index:1;max-width:1000px;margin:auto;padding:32px 24px 22px}.masthead{text-align:center;font-size:.75rem;letter-spacing:.24em;color:#e0d9bd;display:flex;align-items:center;justify-content:center;gap:14px}.small-leaf{font-size:2rem;color:var(--gold);line-height:1}.ambient{position:fixed;pointer-events:none;border:1px solid #c5c9a112;border-radius:50%;width:600px;height:600px}.ambient-one{left:-400px;top:20%;box-shadow:0 0 0 50px #c5c9a105,0 0 0 100px #c5c9a104}.ambient-two{right:-430px;bottom:-200px;box-shadow:0 0 0 65px #c5c9a105,0 0 0 130px #c5c9a104}.invitation{text-align:center;padding:54px 0 12px;min-height:calc(100svh - 135px)}.eyebrow{font-size:.7rem;letter-spacing:.23em;color:var(--gold);margin:0 0 20px}h1{font:normal clamp(2.5rem,6.5vw,4.5rem)/1.13 var(--serif);letter-spacing:-.04em;margin:0}h1 em{font-weight:normal;color:#e1c795}.intro{font-size:1rem;line-height:1.8;color:#cbd6ce;margin:23px 0 0}.envelope{display:block;position:relative;width:min(360px,90%);aspect-ratio:1.55;margin:62px auto 25px;border:0;background:transparent;padding:0;cursor:pointer;perspective:1000px;filter:drop-shadow(0 20px 22px #001e2460);transition:transform .4s}.envelope:hover{transform:translateY(-5px) rotate(-1deg)}.envelope-back{position:absolute;inset:0;border-radius:5px;background:#c5b68f}.paper-peek{position:absolute;inset:13px 21px 20px;background:var(--paper);border-radius:3px;display:flex;align-items:center;flex-direction:column;padding:26px 18px;gap:13px;color:var(--ink);font:italic 1.2rem var(--serif);transition:transform .65s .38s,opacity .4s .9s}.peek-line{height:2px;background:#c7c7b6;width:75%}.peek-line.short{width:50%}.envelope-front{position:absolute;inset:0;background:linear-gradient(140deg,#eee5cd,#e3d6b7);clip-path:polygon(0 0,50% 53%,100% 0,100% 100%,0 100%);border-radius:4px}.envelope-front:after{content:'';position:absolute;inset:0;background:#f0e5cc;clip-path:polygon(0 100%,50% 47%,100% 100%)}.flap{position:absolute;inset:0;background:linear-gradient(180deg,#f7efd9,#ddd0ad);clip-path:polygon(0 0,100% 0,50% 55%);transform-origin:top;transition:transform .8s,filter .8s;backface-visibility:visible}.seal{position:absolute;left:50%;top:42%;width:57px;height:57px;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-5%);background:radial-gradient(circle at 35% 25%,#d7b777,#a78042 80%);border:3px double #efd393;box-shadow:0 3px 4px #57442340,inset 0 0 0 4px #bb9556;color:#fff0c6;font:italic 1.75rem var(--serif);transition:opacity .25s,transform .4s}.envelope-label{position:absolute;bottom:26px;left:0;width:100%;color:#3e5045;font:italic 1.25rem var(--serif)}.envelope-label span{display:block;font:normal .58rem var(--sans);letter-spacing:.18em;margin-top:9px}.tap-hint{font-size:.8rem;color:#d8ddce;letter-spacing:.04em}.tap-hint span{color:var(--gold);padding-right:7px}.opening .seal{opacity:0;transform:translate(-50%,-5%) scale(1.4)}.opening .flap{transform:rotateX(180deg);filter:brightness(.8)}.opening .paper-peek{transform:translateY(-115px);opacity:0}.opening .envelope{pointer-events:none}.opening .tap-hint{opacity:0}footer{text-align:center;font-size:.62rem;letter-spacing:.23em;color:#bac7ba;margin-top:26px}footer span{padding:0 11px;color:var(--gold)}[hidden]{display:none!important}.letter-stage{padding-top:35px}.letter{max-width:680px;margin:0 auto;background:var(--paper);color:#33423b;box-shadow:0 25px 80px #001c2855;border-radius:3px;padding:32px 54px 28px;position:relative;animation:unfold .85s cubic-bezier(.2,.7,.2,1) both;outline:none}.letter:before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#b29150,#e7d4a8,#b29150)}.letter-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e2dfd0;padding-bottom:14px;font-size:.65rem;letter-spacing:.2em;color:#777b65}.letter-mark{font-size:2rem;color:#9c8146;line-height:1}.letter-meta{display:flex;justify-content:space-between;align-items:start;gap:18px;margin:26px 0 30px;font-size:.8rem;line-height:1.7;color:#747a6c}.letter-meta address{font-style:normal}.letter-meta time{text-align:right;white-space:nowrap}h2{font:normal 1.75rem var(--serif);color:var(--ink);margin:0 0 22px}.letter>p,.sign-off>p{font:normal 1.08rem/1.85 var(--serif);margin:0 0 18px}.sign-off{margin:25px 0 27px}.sign-off>p{margin:0}.sign-off .signature{font:italic 1.9rem/1.6 var(--serif);color:#2c5d4b}.letter-actions{border-top:1px solid #e2dfd0;padding-top:25px;display:grid;gap:11px}.button{display:flex;align-items:center;justify-content:center;gap:11px;text-decoration:none;font-size:.88rem;line-height:1.4;min-height:52px;border-radius:5px;padding:13px 15px;transition:background .2s,transform .2s}.button:hover{transform:translateY(-2px)}.button svg{width:21px;height:21px;flex-shrink:0}.primary{background:#235747;color:#fffdf3;border:1px solid #235747}.primary:hover{background:#153d31}.secondary{color:#235747;border:1px solid #bfcbbd;background:transparent}.secondary:hover{background:#edf1e9}.letter>.closing-note{font:italic .8rem/1.6 var(--serif);text-align:center;color:#888b75;margin:20px 0 0}.outside-actions{display:flex;justify-content:center;align-items:center;gap:16px;margin:25px 0 0;color:#9eae9f}.text-button{background:none;border:0;padding:8px 0;color:#d5dece;font-size:.8rem;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.share-status{text-align:center;font-size:.8rem;color:#e1c795;min-height:1em;margin:8px 0}.letter-stage+footer{margin-top:12px}@keyframes unfold{from{opacity:0;transform:translateY(45px) scale(.96)}to{opacity:1;transform:none}}@media(max-width:540px){main{padding:24px 16px 22px}.masthead{font-size:.6rem;letter-spacing:.18em}.invitation{padding-top:45px}.eyebrow{font-size:.6rem}.intro{font-size:.9rem}.envelope{margin-top:57px;width:min(330px,94%)}.letter-stage{padding-top:26px}.letter{padding:24px 25px}.letter-meta{font-size:.72rem;gap:10px;margin:22px 0 26px}.letter>p,.sign-off>p{font-size:1.02rem;line-height:1.8}.button{font-size:.8rem}.letter-top{font-size:.58rem}.ambient{opacity:.5}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head><body>
+<div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+<main><header class="masthead"><span class="small-leaf" aria-hidden="true">❧</span> A NOTE FROM YOUR NEIGHBOUR</header>
+<section class="invitation" id="invitation" aria-labelledby="invitation-title">
+<p class="eyebrow">FOR YOU, WITH WARM REGARDS</p><h1 id="invitation-title">A little hope.<br><em>A personal letter.</em></h1>
+<p class="intro">Sometimes, a few words can brighten our day.<br>There’s something I’d love to share with you.</p>
+<button class="envelope" id="open-card" aria-label="Open your letter from Malusi Nkosi" aria-controls="letter" aria-expanded="false"><span class="envelope-back"></span><span class="paper-peek"><span>Dear Neighbour,</span><span class="peek-line"></span><span class="peek-line short"></span></span><span class="envelope-front"></span><span class="flap"></span><span class="seal" aria-hidden="true">M</span><span class="envelope-label">To my neighbour<span>FROM MALUSI NKOSI</span></span></button>
+<p class="tap-hint" id="tap-hint"><span aria-hidden="true">✧</span> Tap the seal to open your letter</p></section>
+<section class="letter-stage" id="letter-stage" hidden><article class="letter" id="letter" tabindex="-1" aria-labelledby="letter-title"><div class="letter-top"><span class="letter-mark" aria-hidden="true">❧</span><span>A PERSONAL NOTE</span></div>
+<div class="letter-meta"><address>57 Wager Avenue<br>Umhlanga, KZN 4319</address><time datetime="2026-11-14">14 November 2026</time></div><h2 id="letter-title">Dear Neighbour,</h2>
+<p>With so much talk about the local elections in recent months, you may have wondered what will change for our neighbourhood. I’ve wondered about that too, and I wanted to share something that gives me hope.</p>
+<p>On days when the news leaves me feeling uneasy, I find comfort in the Bible’s promise of a peaceful future. The short article linked below explores that promise. I thought you might find it encouraging too.</p>
+<p>If anything in the article stands out to you, or if there’s another Bible topic you’d like to talk about, you’re welcome to send me a message. I’d be glad to hear from you.</p>
+<div class="sign-off"><p>Warm regards,</p><p class="signature">Malusi Nkosi</p></div>
+<div class="letter-actions"><a class="button primary" href="https://l1nq.com/l52f3re" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 5c-3-2-7-2-10-1v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Zm0 0v15"/></svg>Read the encouraging article</a>
+<a class="button secondary" href="https://wa.me/27828753456?text=Hi%20Malusi%2C%20I%20read%20your%20letter%20to%20our%20neighbours%20and%20would%20like%20to%20chat." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13.4 7.8L3 21l1.6-4.7A9 9 0 1 1 21 11.5Z"/><path d="M8 7c0 5 4 9 8 9l1-3-3-1-1 1c-1.5-.8-2.2-1.5-3-3l1-1-1-2Z"/></svg>Message Malusi on WhatsApp</a></div>
+<p class="closing-note">A little encouragement, shared with care.</p></article>
+<div class="outside-actions"><button id="replay" class="text-button">Replay the envelope</button><span aria-hidden="true">·</span><button id="share" class="text-button">Share this letter</button></div><p id="share-status" class="share-status" role="status"></p></section>
+<footer>FROM MALUSI <span aria-hidden="true">✧</span> WITH HOPE</footer></main>
+<noscript><style>.invitation{display:none}.letter-stage[hidden]{display:block}</style></noscript>
+<script>
+'use strict';
+const invitation = document.getElementById('invitation');
+const stage = document.getElementById('letter-stage');
+const openButton = document.getElementById('open-card');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+let opening = false;
+openButton.addEventListener('click', () => {
+  if (opening) return;
+  opening = true;
+  openButton.setAttribute('aria-expanded', 'true');
+  invitation.classList.add('opening');
+  window.setTimeout(() => {
+    invitation.hidden = true;
+    stage.hidden = false;
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    document.getElementById('letter').focus({ preventScroll: true });
+  }, reducedMotion.matches ? 0 : 1350);
+});
+document.getElementById('replay').addEventListener('click', () => {
+  stage.hidden = true;
+  invitation.hidden = false;
+  invitation.classList.remove('opening');
+  openButton.setAttribute('aria-expanded', 'false');
+  document.getElementById('share-status').textContent = '';
+  opening = false;
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  openButton.focus({ preventScroll: true });
+});
+document.getElementById('share').addEventListener('click', async () => {
+  const status = document.getElementById('share-status');
+  const url = new URL(window.location.href);
+  url.hash = '';
+  const data = { title: 'A little hope, from your neighbour', text: 'A personal note from Malusi Nkosi. Open your letter:', url: url.href };
+  try {
+    if (navigator.share) await navigator.share(data);
+    else {
+      await navigator.clipboard.writeText(url.href);
+      status.textContent = 'Link copied. You can paste it into your status or a message.';
+    }
+  } catch (error) {
+    if (error.name !== 'AbortError') status.textContent = 'To share, copy the link from your browser’s address bar.';
+  }
+});
+</script></body></html>
